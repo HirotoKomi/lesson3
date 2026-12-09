@@ -1,0 +1,19 @@
+[project]
+name = "class3"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "komiyama", email = "s2622025@stu.musashino-u.ac.jp" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "flet>=1.1.4",
+]
+
+[project.scripts]
+class3 = "class3:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
